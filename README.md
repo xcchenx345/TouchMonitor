@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/icon-256.png" width="128" alt="TouchMonitor 图标">
+  <img src="docs/banner.png" alt="TouchMonitor —— 把安卓设备变成电脑的触屏显示器" width="100%">
 </p>
 
 <h1 align="center">TouchMonitor · 安卓触屏显示器</h1>
