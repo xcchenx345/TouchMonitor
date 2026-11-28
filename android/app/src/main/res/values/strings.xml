@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">触屏显示器</string>
+    <string name="menu_title">触屏显示器</string>
+    <string name="mode">模式</string>
+    <string name="mode_mirror">控制原显示器</string>
+    <string name="mode_extended">第二显示屏</string>
+    <string name="conn">连接</string>
+    <string name="connect">连接</string>
+    <string name="disconnect">断开</string>
+    <string name="quality">画质</string>
+    <string name="fps">帧率</string>
+    <string name="picture">画面</string>
+    <string name="fit">适应</string>
+    <string name="stretch">拉伸</string>
+    <string name="fill">填充</string>
+    <string name="zoom">缩放</string>
+    <string name="touch">触控</string>
+    <string name="touch_mouse">鼠标</string>
+    <string name="touch_scroll">滚动</string>
+    <string name="touch_pan">平移</string>
+    <string name="keys">按键</string>
+    <string name="keyboard">键盘</string>
+    <string name="osk">系统键盘</string>
+    <string name="right_click">右键</string>
+    <string name="close">关闭</string>
+    <string name="status_idle">未连接</string>
+</resources>
